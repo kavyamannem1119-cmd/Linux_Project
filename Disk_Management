@@ -1,0 +1,6 @@
+Disk Usage commands:
+df -h
+df -m
+df -Th
+du -sh /*
+du -ah /var | sort -rh | head -10 

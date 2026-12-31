@@ -1,0 +1,7 @@
+Memory usage Management
+Basic Commands:
+free -h
+free -m
+cat /proc/meminfo
+top
+

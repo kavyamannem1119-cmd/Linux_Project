@@ -1,0 +1,8 @@
+Chech CPU informatuion
+Basic Commands:
+lscpu
+top
+htop
+uptime
+cat /proc/cpuinfo
+mpstat 
